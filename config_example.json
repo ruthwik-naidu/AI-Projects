@@ -1,0 +1,54 @@
+{
+    "title": "Invoice Data",
+    "output_file": "invoice_extracted.md",
+    "fields": [
+        {
+            "name": "Invoice Number",
+            "page": 0
+        },
+        {
+            "name": "Date",
+            "page": 0
+        },
+        {
+            "name": "Total",
+            "page": 0
+        },
+        {
+            "name": "Customer Name",
+            "page": 0,
+            "bbox": [50, 100, 300, 130]
+        }
+    ],
+    "snapshots": [
+        {
+            "name": "header_section",
+            "page": 0,
+            "bbox": [0, 0, 612, 150],
+            "dpi": 200
+        },
+        {
+            "name": "signature_block",
+            "page": 0,
+            "bbox": [300, 600, 550, 750],
+            "dpi": 300
+        },
+        {
+            "name": "full_page_1",
+            "page": 0
+        }
+    ],
+    "embedded_images": [
+        {
+            "page": 0,
+            "prefix": "logo"
+        }
+    ],
+    "tables": [
+        {
+            "name": "Line Items",
+            "page": 0,
+            "index": 0
+        }
+    ]
+}
